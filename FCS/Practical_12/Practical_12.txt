@@ -1,0 +1,10 @@
+Experiment No: Practical 12
+
+Aim: To understand virtualization by creating an Ubuntu Linux virtual machine in Oracle VirtualBox and performing basic Linux operations inside it.
+
+
+Concepts Covered:
+- Virtualization principles and Hypervisor architectures
+- Creating and provisioning an Ubuntu VM in Oracle VM VirtualBox (RAM, VDI storage)
+- Installing and booting a 64-bit guest operating system from an ISO image
+- Executing basic terminal commands and environment verification inside the guest VM

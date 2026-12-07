@@ -1,0 +1,10 @@
+Experiment No: Practical 8
+
+Aim: To execute basic Linux command-line operations for directory navigation, file management, file viewing, and accessing built-in command help.
+
+
+Concepts Covered:
+- Workspace creation and recursive directory exploration (mkdir -p, ls -R)
+- Creating empty files and modifying timestamps using touch
+- Viewing head, tail, and paginated content (head, tail, cat, less)
+- Querying command syntax and manuals (man, whatis, --help)

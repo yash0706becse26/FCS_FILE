@@ -1,0 +1,10 @@
+Experiment No: Practical 7
+
+Aim: To install and configure Git and perform basic version control operations including initializing a repository, staging files, committing changes, checking diffs, and viewing commit history.
+
+
+Concepts Covered:
+- Installing Git and configuring global user identity (git config)
+- Repository initialization using git init
+- Staging and saving snapshots using git add and git commit
+- Inspecting working tree differences and commit logs (git diff, git status, git log)

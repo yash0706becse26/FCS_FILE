@@ -1,0 +1,10 @@
+Experiment No: Practical 4
+
+Aim: To execute basic Linux user status, privilege, system information, help, and terminal control commands along with their options.
+
+
+Concepts Covered:
+- User identity and session auditing (whoami, id, who, tty)
+- User switching and privilege elevation commands (su, sudo)
+- System kernel, uptime, memory, and date inspection (uname, uptime, free, date, cal, hostname)
+- Built-in command help and history inspection (man, help, history, clear)

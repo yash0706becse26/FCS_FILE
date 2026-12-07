@@ -1,0 +1,10 @@
+Experiment No: Practical 11
+
+Aim: To create and configure an Ubuntu Linux virtual machine on Google Cloud and execute basic Linux operations on it.
+
+
+Concepts Covered:
+- Launching and configuring a cloud-hosted virtual machine environment
+- Accessing remote cloud VM terminal sessions via browser
+- Executing basic Linux filesystem, navigation, and file operations in the cloud
+- Auditing cloud VM hardware, memory, disk usage, and kernel version (whoami, free, df, uname)

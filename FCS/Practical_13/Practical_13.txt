@@ -1,0 +1,10 @@
+Experiment No: Practical 13
+
+Aim: To analyze Linux system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using top, htop, vmstat, iostat, and free.
+
+
+Concepts Covered:
+- Real-time process and CPU load monitoring using top and htop
+- System memory and virtual paging performance analysis using vmstat and free
+- Disk I/O throughput and device utilization tracking using iostat
+- Task inspection, thread counts, and system load averages

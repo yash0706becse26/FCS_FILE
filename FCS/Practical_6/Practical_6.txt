@@ -1,0 +1,10 @@
+Experiment No: Practical 6
+
+Aim: To inspect Linux memory usage using free and vmstat commands, and analyze dynamic memory allocation in C using sbrk() and malloc().
+
+
+Concepts Covered:
+- Linux virtual memory architecture, paging, and demand paging concepts
+- Monitoring physical and swap memory using the free utility
+- Auditing virtual memory, I/O blocks, and CPU stats using vmstat
+- Heap expansion using sbrk() and dynamic allocation using malloc() / free()

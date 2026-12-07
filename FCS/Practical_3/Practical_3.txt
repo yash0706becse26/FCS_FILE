@@ -1,0 +1,10 @@
+Experiment No: Practical 3
+
+Aim: To execute directory-oriented Linux commands (pwd, cd, mkdir, and rmdir) along with their common options.
+
+
+Concepts Covered:
+- Displaying working directory paths with pwd (-L, -P)
+- Navigating Linux directory structures using cd
+- Creating nested directories with specific permissions using mkdir (-p, -m, -v)
+- Safe removal of empty directories using rmdir (-p)

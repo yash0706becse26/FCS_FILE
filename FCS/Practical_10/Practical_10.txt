@@ -1,0 +1,10 @@
+Experiment No: Practical 10
+
+Aim: To study cloud computing service models (IaaS, PaaS, and SaaS) and perform a basic cloud practical activity.
+
+
+Concepts Covered:
+- Differentiating cloud service models: IaaS, PaaS, and SaaS
+- Accessing a cloud-hosted Linux virtual machine shell (Google Cloud Shell - IaaS)
+- Observing managed application platforms (Google App Engine - PaaS)
+- Utilizing web-delivered software applications (Google Docs - SaaS)

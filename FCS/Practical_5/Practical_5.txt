@@ -1,0 +1,10 @@
+Experiment No: Practical 5
+
+Aim: To write and execute C programs using fork(), exec(), and wait() system calls in Linux and observe parent-child process relationships and lifecycle behavior.
+
+
+Concepts Covered:
+- Process creation using the fork() system call
+- Process image replacement using execlp()
+- Parent-child process synchronization and status retrieval using wait()
+- Process lifecycle states and PID/PPID relationships

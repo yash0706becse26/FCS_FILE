@@ -1,0 +1,10 @@
+Experiment No: Practical 2
+
+Aim: To execute basic Linux commands for directory navigation (ls, cd), file manipulation (cp, mv, rm), file viewing (cat, less), and command lookup (whereis, whatis) along with their common options.
+
+
+Concepts Covered:
+- Directory navigation commands (ls, cd) with common flags
+- File manipulation commands: copying (cp), moving/renaming (mv), removing (rm)
+- File viewing and pagination using cat and less
+- Command lookup and manual search utilities (whereis, whatis)

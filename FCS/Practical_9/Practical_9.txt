@@ -1,0 +1,10 @@
+Experiment No: Practical 9
+
+Aim: To create a remote repository on GitHub and synchronize local and remote repositories using git remote, git push, git clone, and git pull.
+
+
+Concepts Covered:
+- Creating a remote GitHub repository and configuring remote aliases (git remote add)
+- Publishing local branches and commits to a remote repository (git push -u)
+- Cloning remote repositories to secondary local workspaces (git clone)
+- Synchronizing repository updates between environments using git pull
